@@ -58,7 +58,7 @@ function decodeGlobeCountries(data){
       return ring;
     }));
     const p=item.p;
-    return {type:"Feature",properties:{ISO_A2_EH:p.c,NAME:p.n,NAME_EN:p.n,NAME_IT:p.i||p.n,LABEL_X:p.x,LABEL_Y:p.y},geometry:{type:"MultiPolygon",coordinates:polygons}};
+    return {type:"Feature",properties:{ISO_A2_EH:p.c,NAME:p.n,NAME_EN:p.n,NAME_IT:p.i||p.n,LABEL_X:p.x,LABEL_Y:p.y,ISLANDS:item.s||null},geometry:{type:"MultiPolygon",coordinates:polygons}};
   });
   return {type:"FeatureCollection",features};
 }
@@ -515,6 +515,48 @@ function drawMap(features){
   });
   updateMapStyleControl();
 }
+// Nome dell'isola cliccata (se il poligono sotto il punto e' un'isola nota), altrimenti "".
+function globeIslandName(feature,coords){
+  const islands=feature&&feature.properties&&feature.properties.ISLANDS;
+  const polygons=feature&&feature.geometry&&feature.geometry.coordinates;
+  if(!islands||!polygons||!coords||!isFinite(coords.lat)||!isFinite(coords.lng)) return "";
+  if(!feature.__islandBoxes){
+    feature.__islandBoxes=polygons.map(polygon=>{
+      const ring=polygon[0];
+      let west=Infinity,south=Infinity,east=-Infinity,north=-Infinity;
+      for(const point of ring){
+        if(point[0]<west) west=point[0];
+        if(point[0]>east) east=point[0];
+        if(point[1]<south) south=point[1];
+        if(point[1]>north) north=point[1];
+      }
+      return {west,south,east,north};
+    });
+  }
+  const x=coords.lng,y=coords.lat,boxes=feature.__islandBoxes;
+  let containing=-1;
+  for(let index=0;index<polygons.length&&containing<0;index++){
+    const box=boxes[index];
+    if(x<box.west||x>box.east||y<box.south||y>box.north) continue;
+    const ring=polygons[index][0];
+    let inside=false;
+    for(let i=0,j=ring.length-1;i<ring.length;j=i++){
+      const a=ring[i],b=ring[j];
+      if((a[1]>y)!==(b[1]>y)&&x<(b[0]-a[0])*(y-a[1])/(b[1]-a[1])+a[0]) inside=!inside;
+    }
+    if(inside) containing=index;
+  }
+  if(containing>=0) return islands[containing]||"";
+  // Click vicinissimo al bordo: prende l'isola nominata piu' vicina entro ~0,1 gradi.
+  let best="",bestDistance=0.1;
+  for(const key of Object.keys(islands)){
+    const box=boxes[+key];
+    const dx=Math.max(box.west-x,0,x-box.east),dy=Math.max(box.south-y,0,y-box.north);
+    const distance=Math.hypot(dx,dy);
+    if(distance<bestDistance){bestDistance=distance;best=islands[key];}
+  }
+  return best;
+}
 function countryName(code){
   if(code==="XK") return "Kosovo";
   return (COUNTRIES.find(country=>country.code===code)||{}).name||code;
@@ -523,12 +565,12 @@ function tooltipFlagUrl(code){
   const urls=mapFlagUrls(code);
   return urls&&urls[0]||specialFlagUrl(code)||"";
 }
-function showMapTooltip(event,code){
+function showMapTooltip(event,code,islandName){
   const tooltip=$("mapTooltip");
   if(!tooltip) return;
   tooltip.replaceChildren();
   const name=document.createElement("span");
-  name.textContent=countryName(code);
+  name.textContent=islandName?`${islandName} (${countryName(code)})`:countryName(code);
   const flag=document.createElement("img");
   flag.alt="";
   const url=tooltipFlagUrl(code);
@@ -577,11 +619,11 @@ function setupCustomGlobeTooltip(){
     const in2d=$("map2d").classList.contains("active")&&$("map2d").contains(event.target);
     if(!in3d&&!in2d) hideMapTooltip();
   });
-  globeInstance.onPolygonClick((feature,event)=>{
+  globeInstance.onPolygonClick((feature,event,coords)=>{
     if(!feature){hideMapTooltip();return;}
     const code=globeCountryCode(feature);
     if(!code) return;
-    showMapTooltip(event||globeLastMouseEvent,code);
+    showMapTooltip(event||globeLastMouseEvent,code,globeIslandName(feature,coords));
   });
 }
 function countryColor(code){

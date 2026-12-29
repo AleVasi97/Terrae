@@ -1,6 +1,6 @@
-const CACHE="atlante-v71-static";
+const CACHE="atlante-v72-static";
 const FLAG_CACHE="atlante-flag-images-v1";
-const STATIC_FILES=["./","./index.html","./style.css?v=71","./countries.js?v=40","./world-map.js?v=38","./app.js?v=71","./manifest.webmanifest","./icon.svg","./apple-touch-icon.png","./icon-192.png","./icon-512.png","./assets/globe.gl.min.js?v=71","./assets/globe-data.js?v=71","./assets/globe-countries.js?v=71"];
+const STATIC_FILES=["./","./index.html","./style.css?v=72","./countries.js?v=40","./world-map.js?v=38","./app.js?v=72","./manifest.webmanifest","./icon.svg","./apple-touch-icon.png","./icon-192.png","./icon-512.png","./assets/globe.gl.min.js?v=72","./assets/globe-data.js?v=72","./assets/globe-countries.js?v=72"];
 const FLAG_HOSTS=new Set(["flagcdn.com","cdn.jsdelivr.net","commons.wikimedia.org","upload.wikimedia.org","thumb.wikimedia.org"]);
 
 self.addEventListener("install",event=>{

@@ -1,0 +1,44 @@
+# Arcipelaghi: nome|codice|sud|ovest|nord|est  -- assegnato alle isolette senza nome il cui centro cade nel riquadro
+Isole Eolie|IT|38.3|14.2|38.85|15.3
+Isole Egadi|IT|37.85|11.95|38.05|12.4
+Isole Pelagie|IT|35.4|12.4|35.95|12.95
+Arcipelago Toscano|IT|42.2|9.7|43.5|11.2
+Isole Ponziane|IT|40.7|12.8|41.0|13.5
+Isole Tremiti|IT|42.05|15.4|42.2|15.6
+Arcipelago della Maddalena|IT|41.0|9.2|41.35|9.55
+Isole Baleari|ES|38.5|1.1|40.2|4.4
+Isole Canarie|ES|27.5|-18.3|29.5|-13.3
+Arcipelago di Madeira|PT|32.3|-17.3|33.2|-16.2
+Isole Selvagens|PT|30.0|-16.1|30.3|-15.7
+Azzorre|PT|36.8|-31.5|39.8|-24.9
+Cicladi|GR|36.3|24.2|37.7|26.2
+Dodecaneso|GR|35.4|26.3|37.5|29.7
+Sporadi|GR|39.0|23.3|39.35|24.2
+Isole Ionie|GR|36.6|19.4|39.9|21.0
+Isole Saroniche|GR|37.2|23.0|37.95|23.6
+Isole Kornati|HR|43.7|15.1|43.95|15.5
+Isole Elafiti|HR|42.6|17.8|42.8|18.1
+Ebridi|GB|55.3|-8.2|58.6|-5.0
+Orcadi|GB|58.7|-3.5|59.5|-2.2
+Shetland|GB|59.8|-2.0|60.9|-0.7
+Isole Scilly|GB|49.85|-6.5|50.0|-6.2
+Isole del Canale|GB|49.1|-2.7|49.8|-2.0
+Lofoten|NO|67.7|12.6|68.6|15.4
+Vesterålen|NO|68.5|14.0|69.3|16.6
+Svalbard|SJ|76.0|9.0|81.0|35.0
+Åland|FI|59.8|19.0|60.6|21.5
+Isole Frisone|NL|53.2|4.6|53.55|6.5
+Isole Frisone|DE|53.5|6.5|53.9|8.0
+Isole Hawaii|US|18.8|-160.8|22.4|-154.7
+Aleutine|US|51.0|-180.0|55.0|-164.0
+Aleutine|US|51.0|172.0|53.5|180.0
+Isole Florida Keys|US|24.4|-82.2|25.4|-80.2
+Isole Galápagos|EC|-1.6|-92.1|1.8|-89.1
+Isole della Baia|HN|15.9|-87.1|16.6|-85.7
+Isole Andamane|IN|10.5|92.0|13.8|93.2
+Isole Nicobare|IN|6.5|93.3|9.5|94.3
+Lakshadweep|IN|8.0|71.5|12.5|74.5
+Isole Whitsunday|AU|-20.7|148.5|-19.9|149.3
+Isole Curili|RU|43.5|145.0|51.0|157.0
+Isole Ryukyu|JP|24.0|122.8|31.0|131.5
+Isole Izu|JP|32.3|138.8|34.9|140.0

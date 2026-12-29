@@ -1,0 +1,649 @@
+# Nome (italiano)|Codice paese|lat|lng   -- punto interno all'isola. Prefisso "*" = isola grande (poligono > 6 gradi^2 ammesso)
+# ITALIA
+Sicilia|IT|37.6|14.1
+Sardegna|IT|40.1|9.0
+Capri|IT|40.55|14.24
+Ischia|IT|40.73|13.90
+Procida|IT|40.76|14.03
+Elba|IT|42.78|10.27
+Lampedusa|IT|35.50|12.60
+Linosa|IT|35.86|12.86
+Pantelleria|IT|36.78|11.99
+Lipari|IT|38.47|14.95
+Stromboli|IT|38.79|15.21
+Vulcano|IT|38.40|14.96
+Salina|IT|38.56|14.85
+Panarea|IT|38.64|15.07
+Filicudi|IT|38.57|14.57
+Alicudi|IT|38.55|14.35
+Favignana|IT|37.93|12.33
+Levanzo|IT|37.99|12.34
+Marettimo|IT|37.97|12.06
+Ustica|IT|38.71|13.18
+Giglio|IT|42.36|10.92
+Giannutri|IT|42.25|11.10
+Montecristo|IT|42.33|10.31
+Capraia|IT|43.05|9.83
+Gorgona|IT|43.43|9.91
+Pianosa|IT|42.58|10.08
+Ponza|IT|40.92|12.96
+Ventotene|IT|40.79|13.43
+Palmarola|IT|40.93|12.86
+San Domino|IT|42.115|15.49
+San Nicola|IT|42.12|15.52
+La Maddalena|IT|41.22|9.40
+Caprera|IT|41.20|9.44
+Asinara|IT|41.08|8.29
+Sant'Antioco|IT|39.05|8.45
+San Pietro|IT|39.14|8.28
+# SPAGNA
+Maiorca|ES|39.62|2.98
+Minorca|ES|39.97|4.10
+Ibiza|ES|38.98|1.43
+Formentera|ES|38.70|1.45
+Cabrera|ES|39.15|2.95
+Tenerife|ES|28.29|-16.55
+Gran Canaria|ES|27.96|-15.60
+Lanzarote|ES|29.04|-13.63
+Fuerteventura|ES|28.36|-14.05
+La Palma|ES|28.68|-17.86
+La Gomera|ES|28.10|-17.11
+El Hierro|ES|27.74|-18.0
+La Graciosa|ES|29.25|-13.50
+# PORTOGALLO
+Madeira|PT|32.75|-16.97
+Porto Santo|PT|33.07|-16.34
+São Miguel|PT|37.78|-25.50
+Santa Maria|PT|36.97|-25.09
+Terceira|PT|38.72|-27.21
+Graciosa|PT|39.05|-28.0
+São Jorge|PT|38.65|-28.05
+Pico|PT|38.47|-28.32
+Faial|PT|38.58|-28.72
+Flores|PT|39.45|-31.13
+Corvo|PT|39.70|-31.10
+# FRANCIA
+Corsica|FR|42.15|9.10
+Belle-Île|FR|47.33|-3.17
+Île de Ré|FR|46.20|-1.43
+Île d'Oléron|FR|45.93|-1.28
+Île d'Yeu|FR|46.72|-2.35
+Ouessant|FR|48.46|-5.09
+Porquerolles|FR|43.00|6.20
+Port-Cros|FR|43.00|6.39
+Île du Levant|FR|43.03|6.46
+Noirmoutier|FR|46.99|-2.25
+Groix|FR|47.64|-3.45
+Bréhat|FR|48.85|-3.0
+Île de Sein|FR|48.04|-4.85
+Basse-Terre|GP|16.2|-61.65
+Grande-Terre|GP|16.3|-61.4
+Marie-Galante|GP|15.95|-61.27
+La Désirade|GP|16.33|-61.06
+Tahiti|PF|-17.65|-149.45
+Moorea|PF|-17.53|-149.83
+Bora Bora|PF|-16.50|-151.74
+Raiatea|PF|-16.83|-151.43
+Huahine|PF|-16.73|-151.03
+Tahaa|PF|-16.62|-151.50
+Rangiroa|PF|-15.15|-147.65
+Nuku Hiva|PF|-8.87|-140.15
+Hiva Oa|PF|-9.75|-139.0
+Fakarava|PF|-16.3|-145.6
+Rurutu|PF|-22.46|-151.35
+Grande Terre|NC|-21.3|165.5
+Isola dei Pini|NC|-22.62|167.5
+Maré|NC|-21.5|168.0
+Lifou|NC|-20.9|167.2
+Ouvéa|NC|-20.6|166.55
+Wallis|WF|-13.29|-176.2
+Futuna|WF|-14.28|-178.1
+Saint-Pierre|PM|46.78|-56.17
+Miquelon|PM|47.1|-56.35
+# GRECIA
+Creta|GR|35.24|24.81
+Rodi|GR|36.20|28.00
+Corfù|GR|39.62|19.70
+Santorini|GR|36.40|25.46
+Mykonos|GR|37.45|25.33
+Naxos|GR|37.05|25.48
+Paros|GR|37.06|25.18
+Milos|GR|36.70|24.42
+Zante|GR|37.79|20.90
+Cefalonia|GR|38.25|20.57
+Itaca|GR|38.38|20.69
+Leucade|GR|38.70|20.65
+Paxos|GR|39.20|20.18
+Coo|GR|36.85|27.15
+Lesbo|GR|39.20|26.33
+Chio|GR|38.40|26.05
+Samo|GR|37.75|26.82
+Taso|GR|40.68|24.70
+Skiathos|GR|39.16|23.49
+Skopelos|GR|39.12|23.72
+Alonissos|GR|39.15|23.87
+Egina|GR|37.74|23.49
+Idra|GR|37.35|23.48
+Poros|GR|37.50|23.46
+Spetses|GR|37.26|23.15
+Eubea|GR|38.55|23.80
+Andro|GR|37.83|24.93
+Tino|GR|37.55|25.16
+Kea|GR|37.62|24.33
+Sifno|GR|36.97|24.72
+Serifo|GR|37.15|24.50
+Citno|GR|37.40|24.42
+Io|GR|36.72|25.32
+Amorgo|GR|36.83|25.90
+Folegandro|GR|36.62|24.92
+Anafi|GR|36.35|25.77
+Siro|GR|37.44|24.93
+Scarpanto|GR|35.75|27.18
+Caso|GR|35.41|26.93
+Simi|GR|36.60|27.85
+Tilo|GR|36.43|27.38
+Nisiro|GR|36.60|27.17
+Calimno|GR|36.97|26.98
+Lero|GR|37.15|26.85
+Patmo|GR|37.32|26.55
+Astypalea|GR|36.55|26.35
+Lemno|GR|39.92|25.15
+Icaria|GR|37.60|26.15
+Samotracia|GR|40.49|25.53
+Citera|GR|36.25|23.02
+Salamina|GR|37.93|23.50
+Castelrosso|GR|36.15|29.58
+Gavdos|GR|34.84|24.08
+# CROAZIA
+Hvar|HR|43.17|16.65
+Brač|HR|43.32|16.65
+Korčula|HR|42.95|17.0
+Vis|HR|43.05|16.18
+Krk|HR|45.08|14.60
+Cres|HR|44.97|14.40
+Lošinj|HR|44.60|14.45
+Pag|HR|44.45|15.05
+Mljet|HR|42.75|17.55
+Rab|HR|44.76|14.76
+Dugi Otok|HR|43.99|15.05
+Šolta|HR|43.39|16.29
+Lastovo|HR|42.76|16.88
+Ugljan|HR|44.08|15.17
+Pašman|HR|43.97|15.33
+Murter|HR|43.82|15.62
+Kornat|HR|43.82|15.30
+Brioni|HR|44.92|13.76
+Čiovo|HR|43.49|16.27
+# REGNO UNITO
+*Gran Bretagna|GB|52.5|-1.5
+Isola di Wight|GB|50.67|-1.30
+Anglesey|GB|53.28|-4.32
+Skye|GB|57.30|-6.25
+Mull|GB|56.45|-6.0
+Islay|GB|55.80|-6.15
+Jura|GB|56.0|-5.9
+Arran|GB|55.58|-5.22
+Bute|GB|55.83|-5.07
+Lewis e Harris|GB|58.1|-6.7
+North Uist|GB|57.6|-7.3
+South Uist|GB|57.25|-7.35
+Barra|GB|57.0|-7.45
+Iona|GB|56.33|-6.40
+Tiree|GB|56.50|-6.88
+Coll|GB|56.62|-6.55
+Eigg|GB|56.9|-6.15
+Rum|GB|57.0|-6.35
+Mainland, Orcadi|GB|59.0|-3.15
+Hoy|GB|58.85|-3.3
+Westray|GB|59.3|-2.95
+Mainland, Shetland|GB|60.3|-1.3
+Unst|GB|60.75|-0.95
+Yell|GB|60.6|-1.1
+Fair Isle|GB|59.53|-1.63
+Lindisfarne|GB|55.67|-1.80
+St Mary's|GB|49.92|-6.30
+Lundy|GB|51.18|-4.67
+Isola Falkland Orientale|FK|-51.75|-58.8
+Isola Falkland Occidentale|FK|-51.8|-60.2
+Grand Cayman|KY|19.33|-81.25
+Cayman Brac|KY|19.70|-79.82
+Little Cayman|KY|19.68|-80.05
+Tortola|VG|18.43|-64.62
+Virgin Gorda|VG|18.45|-64.40
+Anegada|VG|18.73|-64.33
+Providenciales|TC|21.78|-72.27
+Grand Turk|TC|21.47|-71.14
+# IRLANDA
+Inishmore|IE|53.12|-9.72
+Achill|IE|53.96|-10.0
+Valentia|IE|51.93|-10.3
+Skellig Michael|IE|51.77|-10.54
+Great Blasket|IE|52.10|-10.52
+Tory|IE|55.27|-8.25
+Arranmore|IE|55.0|-8.55
+Cape Clear|IE|51.45|-9.5
+# DANIMARCA
+Zelanda|DK|55.45|11.8
+Fionia|DK|55.35|10.3
+Bornholm|DK|55.12|14.92
+Lolland|DK|54.75|11.4
+Møn|DK|54.95|12.3
+Langeland|DK|54.95|10.75
+Ærø|DK|54.9|10.4
+Als|DK|55.0|9.9
+Fanø|DK|55.42|8.4
+Rømø|DK|55.15|8.5
+Samsø|DK|55.87|10.6
+Læsø|DK|57.27|11.0
+Streymoy|FO|62.1|-7.0
+Eysturoy|FO|62.2|-6.85
+Vágar|FO|62.05|-7.2
+Suðuroy|FO|61.55|-6.85
+Sandoy|FO|61.83|-6.75
+# NORVEGIA / SVALBARD
+Austvågøy|NO|68.38|14.9
+Vestvågøy|NO|68.2|13.7
+Flakstadøy|NO|68.1|13.2
+Moskenesøya|NO|67.95|13.0
+Hinnøya|NO|68.65|16.0
+Andøya|NO|69.15|16.0
+Senja|NO|69.3|17.5
+Kvaløya|NO|69.7|18.6
+Smøla|NO|63.4|8.0
+Hitra|NO|63.5|8.8
+Karmøy|NO|59.3|5.3
+Stord|NO|59.8|5.4
+Spitsbergen|SJ|78.5|16.0
+Nordaustlandet|SJ|79.9|23.0
+Edgeøya|SJ|77.8|22.5
+Jan Mayen|SJ|71.0|-8.3
+# SVEZIA / FINLANDIA / ESTONIA
+Gotland|SE|57.5|18.55
+Öland|SE|56.7|16.6
+Orust|SE|58.2|11.65
+Tjörn|SE|58.0|11.6
+Fårö|SE|57.9|19.1
+Fasta Åland|FI|60.2|20.0
+Hailuoto|FI|65.0|24.7
+Saaremaa|EE|58.4|22.5
+Hiiumaa|EE|58.9|22.6
+Muhu|EE|58.6|23.2
+Vormsi|EE|59.0|23.3
+# PAESI BASSI / GERMANIA / POLONIA
+Texel|NL|53.08|4.8
+Vlieland|NL|53.25|4.95
+Terschelling|NL|53.4|5.4
+Ameland|NL|53.45|5.75
+Schiermonnikoog|NL|53.48|6.2
+Goeree-Overflakkee|NL|51.78|4.2
+Schouwen-Duiveland|NL|51.7|3.9
+Bonaire|BQ|12.2|-68.28
+Saba|BQ|17.63|-63.23
+Sint Eustatius|BQ|17.49|-62.97
+Sylt|DE|54.9|8.35
+Föhr|DE|54.7|8.55
+Amrum|DE|54.63|8.38
+Pellworm|DE|54.5|8.65
+Helgoland|DE|54.18|7.89
+Rügen|DE|54.4|13.4
+Usedom|DE|53.9|14.0
+Usedom|PL|53.9|14.2
+Wolin|PL|53.9|14.5
+Fehmarn|DE|54.45|11.2
+Borkum|DE|53.58|6.67
+Norderney|DE|53.7|7.2
+Juist|DE|53.68|6.98
+Langeoog|DE|53.75|7.5
+Spiekeroog|DE|53.77|7.7
+Wangerooge|DE|53.78|7.9
+Hiddensee|DE|54.55|13.1
+# RUSSIA
+*Sachalin|RU|50.0|142.8
+Kunashir|RU|44.0|145.8
+Iturup|RU|45.0|147.6
+*Novaja Zemlja, isola Nord|RU|74.5|57.0
+*Novaja Zemlja, isola Sud|RU|72.0|54.5
+Isola di Wrangel|RU|71.2|-179.5
+Solovki|RU|65.0|35.7
+Kolguev|RU|69.2|49.0
+Olchon|RU|53.1|107.4
+Kotlin|RU|60.0|29.7
+# STATI UNITI
+Hawaii|US|19.6|-155.5
+Oahu|US|21.47|-157.98
+Maui|US|20.8|-156.33
+Kauai|US|22.05|-159.5
+Molokai|US|21.13|-157.0
+Lanai|US|20.83|-156.92
+Niihau|US|21.9|-160.15
+Kahoolawe|US|20.55|-156.6
+Long Island|US|40.8|-73.0
+Martha's Vineyard|US|41.4|-70.6
+Nantucket|US|41.28|-70.05
+Block Island|US|41.17|-71.58
+Staten Island|US|40.58|-74.15
+Kodiak|US|57.5|-153.5
+Unimak|US|54.8|-164.0
+Unalaska|US|53.6|-166.8
+Attu|US|52.9|172.9
+Adak|US|51.8|-176.6
+Isola di San Lorenzo|US|63.4|-170.3
+Nunivak|US|60.0|-166.5
+Isola del Principe di Galles|US|55.5|-132.8
+Chichagof|US|57.8|-135.7
+Baranof|US|57.0|-135.2
+Admiralty|US|57.6|-134.3
+Mount Desert|US|44.35|-68.3
+Isle Royale|US|48.0|-88.8
+Galveston|US|29.25|-94.85
+Padre Island|US|27.0|-97.4
+Santa Catalina|US|33.38|-118.42
+Santa Cruz|US|34.0|-119.75
+Vieques|PR|18.12|-65.45
+Culebra|PR|18.32|-65.3
+Mona|PR|18.08|-67.9
+Saipan|MP|15.18|145.75
+Tinian|MP|15.0|145.63
+Rota|MP|14.15|145.2
+Tutuila|AS|-14.3|-170.7
+Ta'u|AS|-14.23|-169.5
+Saint Thomas|VI|18.35|-64.92
+Saint Croix|VI|17.73|-64.75
+Saint John|VI|18.33|-64.74
+# CANADA
+*Terranova|CA|48.7|-56.0
+Isola del Principe Edoardo|CA|46.4|-63.2
+*Isola di Vancouver|CA|49.6|-125.5
+Cape Breton|CA|46.2|-60.8
+Graham, Haida Gwaii|CA|53.6|-132.3
+Moresby, Haida Gwaii|CA|52.8|-131.7
+*Isola di Baffin|CA|68.5|-71.0
+*Isola di Ellesmere|CA|79.5|-80.0
+*Isola Victoria|CA|70.5|-107.5
+*Isola Banks|CA|73.3|-120.5
+*Isola Devon|CA|75.0|-87.0
+*Isola Axel Heiberg|CA|79.5|-90.5
+*Isola Melville|CA|75.5|-112.5
+*Isola Southampton|CA|64.5|-84.5
+*Isola del Principe di Galles|CA|73.0|-99.0
+*Isola Somerset|CA|73.0|-93.5
+*Isola Bathurst|CA|76.0|-100.5
+Anticosti|CA|49.5|-63.0
+Isole della Maddalena|CA|47.4|-61.85
+Manitoulin|CA|45.7|-82.2
+# MESSICO / AMERICA CENTRALE E MERIDIONALE
+Cozumel|MX|20.43|-86.92
+Isla Mujeres|MX|21.23|-86.73
+Holbox|MX|21.52|-87.38
+Isola di Guadalupe|MX|29.05|-118.27
+Cedros|MX|28.2|-115.2
+Isla Tiburón|MX|29.0|-112.4
+Espíritu Santo|MX|24.45|-110.35
+Socorro|MX|18.78|-110.97
+Isla del Carmen|MX|18.78|-91.55
+Isola di Pasqua|CL|-27.12|-109.35
+Chiloé|CL|-42.65|-73.9
+Robinson Crusoe|CL|-33.63|-78.85
+Navarino|CL|-55.05|-67.6
+*Terra del Fuoco|CL|-54.0|-69.0
+*Terra del Fuoco|AR|-54.0|-67.8
+Isola Riesco|CL|-53.0|-72.5
+Isola Hoste|CL|-55.2|-69.0
+Isola degli Stati|AR|-54.78|-64.3
+Martín García|AR|-34.18|-58.25
+Santa Cruz, Galápagos|EC|-0.63|-90.37
+Isabela, Galápagos|EC|-0.9|-91.0
+San Cristóbal, Galápagos|EC|-0.85|-89.45
+Fernandina, Galápagos|EC|-0.37|-91.55
+Floreana, Galápagos|EC|-1.28|-90.45
+Santiago, Galápagos|EC|-0.23|-90.73
+Española, Galápagos|EC|-1.37|-89.68
+Isla de la Plata|EC|-1.27|-81.07
+Puná|EC|-2.78|-80.1
+Fernando de Noronha|BR|-3.85|-32.42
+Ilha Grande|BR|-23.15|-44.2
+Ilhabela|BR|-23.78|-45.35
+*Marajó|BR|-1.0|-49.5
+Ilha de Santa Catarina|BR|-27.6|-48.5
+Ilha do Bananal|BR|-11.5|-50.2
+Ilha de São Luís|BR|-2.55|-44.3
+Itaparica|BR|-13.0|-38.7
+San Andrés|CO|12.55|-81.72
+Providencia|CO|13.35|-81.37
+Gorgona|CO|2.97|-78.18
+Roatán|HN|16.35|-86.5
+Utila|HN|16.1|-86.93
+Guanaja|HN|16.45|-85.9
+Isola Margarita|VE|10.97|-64.0
+Los Roques|VE|11.85|-66.75
+Isola della Gioventù|CU|21.7|-82.83
+Cayo Largo|CU|21.62|-81.55
+Hispaniola|HT|19.0|-72.5
+Hispaniola|DO|19.0|-70.7
+New Providence|BS|25.03|-77.4
+Grand Bahama|BS|26.6|-78.4
+Andros|BS|24.4|-77.8
+Eleuthera|BS|25.1|-76.2
+Exuma|BS|23.6|-75.9
+Abaco|BS|26.4|-77.1
+Great Inagua|BS|21.05|-73.3
+Cat Island|BS|24.3|-75.5
+Antigua|AG|17.08|-61.8
+Barbuda|AG|17.63|-61.78
+Trinidad|TT|10.45|-61.3
+Tobago|TT|11.23|-60.67
+Saint Kitts|KN|17.34|-62.75
+Nevis|KN|17.15|-62.58
+Saint Vincent|VC|13.25|-61.2
+Bequia|VC|13.0|-61.23
+# AUSTRALIA / OCEANIA
+*Tasmania|AU|-42.0|146.6
+Isola dei Canguri|AU|-35.8|137.2
+K'gari / Fraser Island|AU|-25.25|153.15
+Whitsunday|AU|-20.27|148.95
+Lord Howe|AU|-31.55|159.08
+Melville|AU|-11.6|130.9
+Bathurst|AU|-11.6|130.2
+Groote Eylandt|AU|-13.9|136.6
+Mornington|AU|-16.55|139.4
+Moreton|AU|-27.1|153.4
+North Stradbroke|AU|-27.5|153.45
+Magnetic Island|AU|-19.15|146.85
+Rottnest|AU|-32.0|115.5
+Phillip Island|AU|-38.5|145.2
+Flinders|AU|-40.0|148.0
+King Island|AU|-39.9|143.95
+Thursday Island|AU|-10.58|142.22
+*Isola del Nord|NZ|-38.5|175.8
+*Isola del Sud|NZ|-43.7|170.5
+Stewart|NZ|-47.0|167.85
+Waiheke|NZ|-36.8|175.1
+Great Barrier|NZ|-36.2|175.4
+Chatham|NZ|-44.0|-176.5
+Kapiti|NZ|-40.85|174.9
+Rarotonga|CK|-21.23|-159.78
+Aitutaki|CK|-18.85|-159.78
+Atafu|TK|-8.55|-172.5
+Nukunonu|TK|-9.17|-171.85
+Fakaofo|TK|-9.37|-171.25
+*Nuova Guinea|PG|-6.0|145.0
+*Nuova Britannia|PG|-6.2|150.5
+Nuova Irlanda|PG|-3.3|151.9
+Bougainville|PG|-6.2|155.4
+Viti Levu|FJ|-17.8|178.0
+Vanua Levu|FJ|-16.55|179.2
+Taveuni|FJ|-16.85|-179.98
+Tongatapu|TO|-21.18|-175.2
+Vava'u|TO|-18.65|-173.98
+Efate|VU|-17.7|168.4
+Espiritu Santo|VU|-15.5|166.9
+Tanna|VU|-19.5|169.4
+Guadalcanal|SB|-9.6|160.2
+Malaita|SB|-9.0|161.0
+Upolu|WS|-13.92|-171.74
+Savai'i|WS|-13.6|-172.45
+Pohnpei|FM|6.9|158.2
+Yap|FM|9.55|138.1
+Tarawa|KI|1.45|173.0
+Kiritimati|KI|1.87|-157.4
+Majuro|MH|7.1|171.2
+Kwajalein|MH|8.7|167.7
+Babeldaob|PW|7.5|134.58
+Funafuti|TV|-8.52|179.2
+# ASIA
+*Giava|ID|-7.5|110.0
+*Sumatra|ID|0.5|101.5
+*Borneo|ID|-0.5|114.0
+*Borneo|MY|3.5|113.5
+Borneo|BN|4.55|114.7
+*Sulawesi|ID|-2.0|121.0
+Bali|ID|-8.35|115.1
+Lombok|ID|-8.55|116.4
+Sumbawa|ID|-8.65|117.5
+Flores|ID|-8.65|121.2
+Sumba|ID|-9.7|120.0
+Komodo|ID|-8.55|119.5
+Timor|ID|-9.65|123.8
+Timor|TL|-8.8|125.9
+Halmahera|ID|0.8|127.9
+Seram|ID|-3.0|129.5
+Ambon|ID|-3.65|128.2
+Buru|ID|-3.4|126.6
+*Nuova Guinea|ID|-4.0|138.0
+Nias|ID|1.1|97.6
+Bangka|ID|-2.3|106.1
+Belitung|ID|-2.85|107.95
+Madura|ID|-7.0|113.3
+Batam|ID|1.1|104.0
+Bintan|ID|1.1|104.5
+Siberut|ID|-1.4|98.9
+Biak|ID|-1.0|136.05
+Weh|ID|5.85|95.3
+*Luzon|PH|16.0|121.0
+*Mindanao|PH|7.5|125.0
+Cebu|PH|10.3|123.9
+Palawan|PH|9.8|118.7
+Boracay|PH|11.97|121.92
+Siargao|PH|9.85|126.05
+Bohol|PH|9.85|124.2
+Leyte|PH|10.9|124.9
+Samar|PH|12.0|125.0
+Negros|PH|10.0|123.0
+Panay|PH|11.2|122.5
+Mindoro|PH|13.0|121.1
+Camiguin|PH|9.17|124.72
+Busuanga|PH|12.1|120.1
+Langkawi|MY|6.35|99.8
+Penang|MY|5.4|100.25
+Tioman|MY|2.8|104.17
+Perhentian|MY|5.9|102.75
+Redang|MY|5.77|103.02
+Labuan|MY|5.3|115.2
+Phuket|TH|7.95|98.35
+Koh Samui|TH|9.5|100.0
+Koh Phangan|TH|9.75|100.03
+Koh Tao|TH|10.09|99.84
+Koh Phi Phi Don|TH|7.74|98.77
+Koh Lanta|TH|7.6|99.05
+Koh Chang|TH|12.05|102.35
+Koh Lipe|TH|6.49|99.3
+Koh Kood|TH|11.65|102.55
+Koh Tarutao|TH|6.65|99.65
+Phú Quốc|VN|10.23|104.0
+Côn Đảo|VN|8.7|106.6
+Cát Bà|VN|20.8|107.0
+Koh Rong|KH|10.7|103.28
+*Honshu|JP|36.0|138.0
+*Hokkaido|JP|43.4|142.8
+Kyushu|JP|32.8|131.0
+Shikoku|JP|33.75|133.5
+Okinawa|JP|26.5|127.95
+Awaji|JP|34.35|134.85
+Sado|JP|38.0|138.4
+Tsushima|JP|34.4|129.3
+Yakushima|JP|30.35|130.5
+Tanegashima|JP|30.6|131.0
+Amami Ōshima|JP|28.35|129.5
+Ishigaki|JP|24.4|124.2
+Miyako|JP|24.78|125.3
+Iriomote|JP|24.35|123.8
+Yonaguni|JP|24.45|123.0
+Rishiri|JP|45.18|141.24
+Izu Ōshima|JP|34.74|139.4
+Hachijō|JP|33.1|139.8
+Chichijima|JP|27.07|142.2
+Miyajima|JP|34.28|132.32
+Naoshima|JP|34.46|133.99
+Shōdoshima|JP|34.5|134.3
+Oki|JP|36.25|133.3
+Jeju|KR|33.4|126.55
+Ulleungdo|KR|37.5|130.87
+Ganghwa|KR|37.7|126.4
+Geoje|KR|34.85|128.6
+Hainan|CN|19.2|109.8
+Chongming|CN|31.65|121.4
+Zhoushan|CN|30.0|122.1
+Isola di Hong Kong|HK|22.27|114.17
+Lantau|HK|22.25|113.95
+Penghu|TW|23.57|119.58
+Kinmen|TW|24.45|118.37
+Grande Andamane|IN|12.4|92.8
+Havelock|IN|11.97|92.99
+Grande Nicobar|IN|7.0|93.8
+Car Nicobar|IN|9.15|92.8
+Minicoy|IN|8.28|73.05
+Salsette|IN|19.15|72.9
+Majuli|IN|26.95|94.2
+Bhola|BD|22.2|90.6
+Ramree|MM|19.1|93.8
+Gozo|MT|36.05|14.25
+Mahé|SC|-4.65|55.45
+Praslin|SC|-4.32|55.73
+La Digue|SC|-4.36|55.83
+Santiago|CV|15.05|-23.62
+São Vicente|CV|16.85|-24.98
+Sal|CV|16.72|-22.93
+Boa Vista|CV|16.1|-22.8
+Fogo|CV|14.95|-24.37
+Santo Antão|CV|17.07|-25.17
+Maio|CV|15.2|-23.17
+São Nicolau|CV|16.62|-24.3
+Grande Comore|KM|-11.7|43.3
+Anjouan|KM|-12.2|44.45
+Mohéli|KM|-12.3|43.7
+São Tomé|ST|0.2|6.6
+Príncipe|ST|1.62|7.4
+Rodrigues|MU|-19.7|63.42
+Nosy Be|MG|-13.3|48.2
+Isola di Sainte-Marie|MG|-17.0|49.85
+Heimaey|IS|63.43|-20.27
+Grímsey|IS|66.55|-18.0
+Bioko|GQ|3.5|8.7
+Annobón|GQ|-1.42|5.63
+Bubaque|GW|11.28|-15.83
+# AFRICA / MEDIO ORIENTE
+Zanzibar|TZ|-6.15|39.3
+Pemba|TZ|-5.1|39.75
+Mafia|TZ|-7.9|39.75
+Isola di Mozambico|MZ|-15.03|40.74
+Bazaruto|MZ|-21.6|35.47
+Inhaca|MZ|-26.05|32.93
+Lamu|KE|2.27|40.9
+Socotra|YE|12.5|53.9
+Perim|YE|12.65|43.4
+Kamaran|YE|15.35|42.6
+Masirah|OM|20.45|58.8
+Dahlak Kebir|ER|15.7|40.1
+Farasan|SA|16.7|42.1
+Failaka|KW|29.45|48.35
+Qeshm|IR|26.8|55.8
+Kish|IR|26.55|53.98
+Hormuz|IR|27.05|56.46
+Gerba|TN|33.8|10.9
+Kerkennah|TN|34.7|11.17
+Tiran|EG|27.95|34.57
+Isole dei Principi|TR|40.86|29.13
+Bozcaada|TR|39.83|26.07
+Gökçeada|TR|40.18|25.85
+Marmara|TR|40.6|27.6
+Sazan|AL|40.5|19.28
