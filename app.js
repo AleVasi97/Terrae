@@ -739,7 +739,7 @@ $("clearBtn").addEventListener("click",()=>{draft.clear();renderList();});
 $("confirmBtn").addEventListener("click",()=>{visited=new Set(draft);save();closeSheet();});
 $("exportBtn").addEventListener("click",()=>{
   const blob=new Blob([JSON.stringify({visited:[...visited],version:2},null,2)],{type:"application/json"});
-  const url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download="backup-atlante.json";a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
+  const url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download="backup-terrae.json";a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
 });
 $("importBtn").addEventListener("click",()=>$("fileInput").click());
 $("fileInput").addEventListener("change",async e=>{

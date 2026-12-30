@@ -1,4 +1,4 @@
-ATLANTE VIAGGI — ZIP COMPLETO
+TERRAE — ZIP COMPLETO
 
 Questa versione contiene i 205 Stati e territori della lista concordata, più l'Antartide come destinazione aggiuntiva (206a voce). La Groenlandia non è selezionabile separatamente e sulla mappa segue la Danimarca.
 La ricerca può essere eseguita per nome dello Stato/territorio oppure per continente (Africa, America Settentrionale, America Meridionale, Asia, Europa, Oceania, Antartide). Sono disponibili anche pulsanti rapidi per i continenti.
@@ -16,11 +16,11 @@ Selezione: le modifiche sono applicate solo con Conferma.
 Dati: salvati localmente; disponibili Esporta e Importa backup.
 
 Pubblicazione su GitHub Pages:
-1. Accedi a https://github.com e crea un nuovo repository, per esempio "atlante-viaggi". Per la pubblicazione gratuita con Pages, scegli un repository pubblico.
+1. Accedi a https://github.com e crea un nuovo repository, per esempio "terrae". Per la pubblicazione gratuita con Pages, scegli un repository pubblico.
 2. Nel repository scegli Add file > Upload files e carica tutti i file e le cartelle di questa applicazione direttamente nella cartella principale del repository (non dentro una cartella aggiuntiva). Includi anche icon.svg, apple-touch-icon.png, icon-192.png e icon-512.png.
 3. Premi Commit changes per salvare i file nel branch "main".
 4. Vai in Settings > Pages. In Build and deployment scegli "Deploy from a branch", seleziona il branch "main" e la cartella "/ (root)", poi premi Save.
-5. Attendi che la pubblicazione termini nella sezione Actions. L'indirizzo sarà https://NOME-UTENTE.github.io/NOME-REPOSITORY/ (per esempio https://mario.github.io/atlante-viaggi/).
+5. Attendi che la pubblicazione termini nella sezione Actions. L'indirizzo sarà https://NOME-UTENTE.github.io/NOME-REPOSITORY/ (per esempio https://mario.github.io/terrae/).
 6. Apri quell'indirizzo in Safari sull'iPhone. Tocca Condividi > Aggiungi alla schermata Home, controlla il nome e tocca Aggiungi. L'icona del mappamondo verrà usata nella schermata Home.
 
 Per aggiornare l'app in futuro, carica i file modificati nello stesso repository e fai Commit changes. Mantieni lo stesso indirizzo del sito per ritrovare i dati salvati localmente sull'iPhone.
