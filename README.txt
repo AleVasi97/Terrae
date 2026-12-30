@@ -1,4 +1,4 @@
-TERRAE — ZIP COMPLETO
+TERRAE
 
 Questa versione contiene i 205 Stati e territori della lista concordata, più l'Antartide come destinazione aggiuntiva (206a voce). La Groenlandia non è selezionabile separatamente e sulla mappa segue la Danimarca.
 La ricerca può essere eseguita per nome dello Stato/territorio oppure per continente (Africa, America Settentrionale, America Meridionale, Asia, Europa, Oceania, Antartide). Sono disponibili anche pulsanti rapidi per i continenti.
