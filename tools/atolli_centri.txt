@@ -1,0 +1,411 @@
+# Centri di arcipelaghi/atolli: Nome|CodicePaese|lat|lng|raggio_max_gradi
+# Ogni poligono ancora senza nome (area < 2 gradi^2) prende il nome del centro piu vicino entro il raggio.
+# Per correggere o aggiungere: modifica questo file e rilancia tools/build_globe_countries.py
+# --- Maldive (atolli) ---
+Malé|MV|4.175|73.51|0.04
+Atollo Haa Alif|MV|6.95|73.2|0.45
+Atollo Haa Dhaalu|MV|6.62|73.07|0.45
+Atollo Shaviyani|MV|6.17|73.27|0.45
+Atollo Noonu|MV|5.75|73.4|0.45
+Atollo Raa|MV|5.5|72.95|0.45
+Atollo Baa|MV|5.15|73.0|0.45
+Atollo Lhaviyani|MV|5.4|73.55|0.45
+Atollo di Malé Nord|MV|4.5|73.55|0.45
+Atollo di Malé Sud|MV|3.95|73.5|0.45
+Atollo di Ari Nord (Alif Alif)|MV|4.0|72.85|0.45
+Atollo di Ari Sud (Alif Dhaal)|MV|3.65|72.75|0.45
+Atollo Vaavu|MV|3.45|73.5|0.45
+Atollo Meemu|MV|3.0|73.55|0.45
+Atollo Faafu|MV|3.25|72.95|0.45
+Atollo Dhaalu|MV|2.65|72.9|0.45
+Atollo Thaa|MV|2.2|73.1|0.45
+Atollo Laamu|MV|1.85|73.4|0.45
+Atollo Gaafu Alif|MV|0.65|73.4|0.45
+Atollo Gaafu Dhaalu|MV|0.5|73.2|0.45
+Fuvahmulah|MV|-0.3|73.42|0.15
+Atollo Addu (Seenu)|MV|-0.65|73.15|0.3
+# --- Bahamas ---
+Bimini|BS|25.73|-79.30|0.15
+Isole Berry|BS|25.6|-77.85|0.3
+Grand Bahama|BS|26.6|-78.4|0.4
+Isole Abaco|BS|26.4|-77.1|0.4
+Andros|BS|24.4|-77.9|0.6
+New Providence|BS|25.03|-77.4|0.12
+Harbour Island|BS|25.5|-76.65|0.05
+Spanish Wells|BS|25.53|-76.75|0.05
+Eleuthera|BS|25.1|-76.15|0.35
+Cat Island|BS|24.3|-75.5|0.3
+San Salvador|BS|24.05|-74.5|0.2
+Rum Cay|BS|23.68|-74.85|0.12
+Long Island|BS|23.2|-75.1|0.3
+Conception Island|BS|23.85|-75.1|0.1
+Isole Exuma|BS|24.3|-76.5|0.5
+Great Exuma|BS|23.5|-75.8|0.25
+Crooked Island|BS|22.75|-74.2|0.2
+Acklins|BS|22.35|-74.0|0.2
+Mayaguana|BS|22.4|-73.0|0.2
+Ragged Island|BS|22.2|-75.7|0.2
+Great Inagua|BS|21.05|-73.3|0.3
+Little Inagua|BS|21.5|-73.0|0.1
+Cay Sal|BS|23.7|-80.4|0.3
+# --- Polinesia francese ---
+Rangiroa|PF|-15.12|-147.7|0.35
+Tikehau|PF|-15.0|-148.2|0.15
+Mataiva|PF|-14.87|-148.7|0.1
+Manihi|PF|-14.43|-146.0|0.15
+Ahe|PF|-14.5|-146.3|0.1
+Takaroa|PF|-14.45|-145.0|0.12
+Takapoto|PF|-14.65|-145.2|0.12
+Arutua|PF|-15.3|-146.7|0.15
+Apataki|PF|-15.45|-146.35|0.15
+Kaukura|PF|-15.75|-146.85|0.12
+Toau|PF|-15.9|-146.1|0.12
+Fakarava|PF|-16.3|-145.6|0.3
+Anaa|PF|-17.35|-145.5|0.15
+Makemo|PF|-16.6|-143.6|0.3
+Raroia|PF|-16.05|-142.45|0.15
+Takume|PF|-15.85|-142.25|0.1
+Hikueru|PF|-17.6|-142.6|0.12
+Napuka|PF|-14.18|-141.2|0.12
+Tepoto|PF|-14.0|-141.3|0.06
+Fangatau|PF|-15.8|-140.9|0.12
+Fakahina|PF|-16.0|-140.15|0.1
+Amanu|PF|-17.8|-140.8|0.15
+Hao|PF|-18.25|-140.9|0.25
+Tatakoto|PF|-17.35|-138.4|0.12
+Vahitahi|PF|-18.8|-138.4|0.1
+Nukutavake|PF|-19.3|-138.8|0.1
+Pukarua|PF|-18.3|-137.0|0.1
+Reao|PF|-18.5|-136.4|0.12
+Tureia|PF|-20.8|-138.5|0.12
+Mururoa|PF|-21.85|-138.9|0.2
+Fangataufa|PF|-22.25|-138.75|0.1
+Marutea Sud|PF|-21.5|-135.6|0.12
+Tahiti|PF|-17.65|-149.45|0.3
+Moorea|PF|-17.54|-149.83|0.15
+Tetiaroa|PF|-17.0|-149.55|0.1
+Maiao|PF|-17.65|-150.65|0.1
+Huahine|PF|-16.75|-151.0|0.15
+Raiatea|PF|-16.8|-151.45|0.14
+Taha'a|PF|-16.63|-151.5|0.12
+Bora Bora|PF|-16.5|-151.74|0.12
+Maupiti|PF|-16.45|-152.25|0.1
+Tupai|PF|-16.3|-151.8|0.08
+Maupihaa (Mopelia)|PF|-16.8|-153.9|0.1
+Scilly (Manuae)|PF|-16.45|-154.7|0.1
+Bellinghausen|PF|-15.8|-154.5|0.1
+Nuku Hiva|PF|-8.85|-140.1|0.3
+Ua Pou|PF|-9.4|-140.1|0.15
+Ua Huka|PF|-8.92|-139.55|0.15
+Hiva Oa|PF|-9.75|-139.0|0.25
+Tahuata|PF|-9.95|-139.1|0.1
+Fatu Hiva|PF|-10.45|-138.65|0.12
+Fatu Huku|PF|-9.43|-138.93|0.06
+Tubuai|PF|-23.37|-149.45|0.15
+Raivavae|PF|-23.87|-147.67|0.15
+Rurutu|PF|-22.47|-151.35|0.15
+Rimatara|PF|-22.65|-152.8|0.12
+Rapa|PF|-27.6|-144.35|0.15
+Marotiri|PF|-27.9|-143.45|0.1
+Mangareva (Gambier)|PF|-23.12|-134.97|0.4
+Isole Acteon|PF|-21.35|-136.0|0.3
+# --- Figi ---
+Viti Levu|FJ|-17.8|178.0|0.9
+Vanua Levu|FJ|-16.6|179.2|0.8
+Taveuni|FJ|-16.85|-179.97|0.25
+Kadavu|FJ|-19.05|178.2|0.35
+Isole Yasawa|FJ|-17.0|177.4|0.4
+Isole Mamanuca|FJ|-17.65|177.1|0.22
+Ovalau|FJ|-17.7|178.8|0.15
+Gau|FJ|-17.95|179.3|0.15
+Koro|FJ|-17.3|179.4|0.15
+Isole Lau|FJ|-18.2|-178.7|1.0
+Rotuma|FJ|-12.5|177.05|0.1
+# --- Vanuatu ---
+Espiritu Santo|VU|-15.4|166.8|0.5
+Malekula|VU|-16.25|167.5|0.3
+Efate|VU|-17.7|168.4|0.25
+Erromango|VU|-18.8|169.1|0.2
+Tanna|VU|-19.5|169.4|0.2
+Aneityum|VU|-20.2|169.8|0.15
+Ambrym|VU|-16.25|168.1|0.15
+Pentecoste|VU|-15.7|168.2|0.15
+Ambae|VU|-15.4|167.9|0.12
+Maewo|VU|-15.1|168.1|0.12
+Epi|VU|-16.75|168.2|0.15
+Isole Banks|VU|-13.8|167.5|0.5
+Isole Torres|VU|-13.2|166.6|0.3
+# --- Isole Salomone ---
+Guadalcanal|SB|-9.6|160.2|0.5
+Malaita|SB|-9.0|161.0|0.5
+Santa Isabel|SB|-8.0|159.0|0.5
+Choiseul|SB|-7.0|157.0|0.5
+New Georgia|SB|-8.3|157.5|0.35
+Isole Russell|SB|-9.05|159.2|0.2
+Isole Florida (Nggela)|SB|-9.0|160.2|0.2
+Makira (San Cristobal)|SB|-10.6|161.9|0.4
+Rennell|SB|-11.65|160.2|0.2
+Bellona|SB|-11.3|159.8|0.1
+Isole Santa Cruz (Temotu)|SB|-10.7|165.9|0.5
+Isole Shortland|SB|-7.0|155.8|0.2
+Vella Lavella|SB|-7.7|156.65|0.15
+Kolombangara|SB|-8.0|157.1|0.15
+Ontong Java|SB|-5.3|159.4|0.4
+Rendova|SB|-8.5|157.3|0.12
+# --- Kiribati ---
+Tarawa|KI|1.45|173.0|0.3
+Abaiang|KI|1.85|173.0|0.15
+Marakei|KI|2.05|173.3|0.1
+Butaritari|KI|3.15|172.8|0.15
+Makin|KI|3.35|172.97|0.1
+Maiana|KI|1.0|173.0|0.15
+Abemama|KI|0.4|173.85|0.15
+Kuria|KI|0.2|173.4|0.08
+Aranuka|KI|0.17|173.6|0.08
+Nonouti|KI|-0.65|174.35|0.15
+Tabiteuea|KI|-1.4|174.8|0.2
+Beru|KI|-1.35|176.0|0.12
+Nikunau|KI|-1.35|176.45|0.1
+Onotoa|KI|-1.85|175.55|0.12
+Tamana|KI|-2.5|175.97|0.1
+Arorae|KI|-2.65|176.8|0.1
+Banaba|KI|-0.85|169.53|0.1
+Kiritimati (Christmas)|KI|1.87|-157.4|0.5
+Tabuaeran (Fanning)|KI|3.87|-159.35|0.2
+Teraina (Washington)|KI|4.7|-160.4|0.1
+Malden|KI|-4.0|-154.95|0.1
+Starbuck|KI|-5.63|-155.9|0.1
+Kanton (Canton)|KI|-2.8|-171.7|0.2
+Orona|KI|-4.5|-172.2|0.1
+Nikumaroro|KI|-4.68|-174.5|0.1
+Rawaki|KI|-3.72|-170.7|0.1
+Manra|KI|-4.45|-171.25|0.1
+Enderbury|KI|-3.13|-171.08|0.1
+Birnie|KI|-3.58|-171.5|0.1
+McKean|KI|-3.6|-174.1|0.1
+# --- Isole Marshall ---
+Majuro|MH|7.1|171.2|0.3
+Arno|MH|7.1|171.6|0.15
+Mili|MH|6.15|171.9|0.15
+Aur|MH|8.3|171.1|0.12
+Maloelap|MH|8.7|171.1|0.15
+Wotje|MH|9.45|170.2|0.15
+Likiep|MH|9.9|169.2|0.15
+Ailuk|MH|10.3|169.9|0.12
+Mejit|MH|10.3|170.85|0.08
+Utirik|MH|11.25|169.85|0.1
+Ailinglaplap|MH|7.4|168.7|0.2
+Jaluit|MH|5.9|169.65|0.2
+Kili|MH|5.65|169.1|0.08
+Ebon|MH|4.6|168.7|0.12
+Namdrik|MH|5.6|168.15|0.08
+Namu|MH|5.7|168.0|0.15
+Lib|MH|8.3|167.4|0.06
+Kwajalein|MH|9.2|167.4|0.35
+Ujae|MH|8.9|165.7|0.12
+Wotho|MH|10.1|166.0|0.12
+Rongelap|MH|11.15|166.85|0.2
+Bikini|MH|11.6|165.4|0.2
+Enewetak|MH|11.5|162.35|0.3
+# --- Micronesia, Palau ---
+Pohnpei|FM|6.9|158.2|0.3
+Kosrae|FM|5.3|163.0|0.15
+Chuuk (Truk)|FM|7.4|151.8|0.6
+Yap|FM|9.55|138.1|0.2
+Ulithi|FM|10.0|139.8|0.25
+Woleai|FM|7.35|143.9|0.2
+Satawal|FM|7.35|147.0|0.1
+Mokil|FM|6.67|159.75|0.08
+Pingelap|FM|6.2|160.7|0.08
+Ngatik|FM|5.8|157.2|0.12
+Nukuoro|FM|3.85|154.95|0.1
+Kapingamarangi|FM|1.1|154.8|0.1
+Babeldaob|PW|7.5|134.6|0.25
+Koror|PW|7.35|134.5|0.06
+Rock Islands|PW|7.25|134.4|0.12
+Peleliu|PW|7.0|134.25|0.07
+Angaur|PW|6.9|134.15|0.06
+Kayangel|PW|8.08|134.7|0.1
+Sonsorol|PW|5.33|132.2|0.1
+Hatohobei|PW|3.0|131.1|0.1
+# --- Seychelles ---
+Mahé|SC|-4.65|55.45|0.15
+Praslin|SC|-4.33|55.73|0.08
+La Digue|SC|-4.37|55.83|0.06
+Silhouette|SC|-4.48|55.23|0.08
+Frégate|SC|-4.58|55.94|0.06
+Bird|SC|-3.72|55.2|0.06
+Denis|SC|-3.8|55.67|0.06
+Platte|SC|-5.85|55.38|0.08
+Desroches|SC|-5.7|53.65|0.15
+Alphonse|SC|-7.0|52.7|0.2
+Coëtivy|SC|-7.13|56.27|0.1
+Aldabra|SC|-9.4|46.4|0.3
+Assomption|SC|-9.75|46.5|0.1
+Cosmoledo|SC|-9.7|47.6|0.15
+Astove|SC|-10.1|47.7|0.1
+Farquhar|SC|-10.15|51.1|0.3
+# --- Isole Cook, Tonga, Samoa, Tuvalu, Tokelau ---
+Rarotonga|CK|-21.23|-159.78|0.15
+Aitutaki|CK|-18.85|-159.78|0.15
+Atiu|CK|-19.99|-158.12|0.1
+Mauke|CK|-20.15|-157.35|0.1
+Mitiaro|CK|-19.85|-157.7|0.08
+Mangaia|CK|-21.93|-157.93|0.1
+Manihiki|CK|-10.4|-161.0|0.12
+Rakahanga|CK|-10.03|-161.1|0.1
+Pukapuka|CK|-10.88|-165.83|0.12
+Palmerston|CK|-18.04|-163.17|0.12
+Penrhyn|CK|-9.0|-158.05|0.15
+Suwarrow|CK|-13.25|-163.1|0.12
+Tongatapu|TO|-21.15|-175.2|0.25
+'Eua|TO|-21.4|-174.9|0.1
+Isole Ha'apai|TO|-19.8|-174.35|0.35
+Tofua e Kao|TO|-19.75|-175.07|0.1
+Isole Vava'u|TO|-18.65|-174.0|0.3
+Niuatoputapu|TO|-15.95|-173.75|0.1
+Niuafo'ou|TO|-15.6|-175.63|0.1
+Upolu|WS|-13.92|-171.74|0.3
+Savai'i|WS|-13.6|-172.45|0.4
+Manono|WS|-13.85|-172.1|0.04
+Apolima|WS|-13.82|-172.15|0.04
+Tutuila|AS|-14.3|-170.7|0.2
+Ofu e Olosega|AS|-14.17|-169.65|0.1
+Ta'u|AS|-14.23|-169.5|0.1
+Rose Atoll|AS|-14.55|-168.15|0.1
+Swains|AS|-11.05|-171.08|0.1
+Funafuti|TV|-8.52|179.2|0.15
+Nanumea|TV|-5.68|176.13|0.1
+Nanumanga|TV|-6.28|176.32|0.08
+Niutao|TV|-6.1|177.33|0.08
+Nui|TV|-7.23|177.15|0.1
+Vaitupu|TV|-7.48|178.68|0.1
+Nukufetau|TV|-8.0|178.5|0.12
+Nukulaelae|TV|-9.38|179.85|0.1
+Niulakita|TV|-10.78|179.47|0.1
+Atafu|TK|-8.55|-172.5|0.1
+Nukunonu|TK|-9.17|-171.85|0.1
+Fakaofo|TK|-9.38|-171.25|0.1
+# --- Nuova Caledonia, Papua Nuova Guinea ---
+Isola Maré|NC|-21.5|168.0|0.15
+Lifou|NC|-20.9|167.2|0.2
+Ouvéa|NC|-20.5|166.55|0.2
+Tiga|NC|-21.1|167.8|0.08
+Isola dei Pini|NC|-22.63|167.5|0.15
+Isole Belep|NC|-19.7|163.65|0.15
+Manus|PG|-2.1|147.0|0.4
+Mussau|PG|-1.5|149.65|0.15
+Emirau|PG|-1.65|150.0|0.1
+Lihir|PG|-3.1|152.6|0.12
+Tabar|PG|-2.95|152.0|0.12
+Duke of York|PG|-4.2|152.45|0.1
+Umboi|PG|-5.6|147.9|0.15
+Karkar|PG|-4.65|146.0|0.1
+Buka|PG|-5.2|154.6|0.15
+Nissan|PG|-4.5|154.2|0.1
+Carteret|PG|-4.7|155.4|0.1
+Isole Trobriand (Kiriwina)|PG|-8.6|151.05|0.25
+Woodlark|PG|-9.1|152.8|0.15
+Fergusson|PG|-9.5|150.6|0.15
+Goodenough|PG|-9.3|150.3|0.12
+Normanby|PG|-10.0|151.0|0.2
+Misima|PG|-10.65|152.75|0.2
+Rossel|PG|-11.35|154.2|0.25
+# --- Indonesia ---
+Waigeo (Raja Ampat)|ID|-0.35|130.8|0.35
+Batanta (Raja Ampat)|ID|-0.85|130.65|0.12
+Salawati (Raja Ampat)|ID|-1.05|130.9|0.15
+Misool (Raja Ampat)|ID|-1.9|130.0|0.35
+Kofiau (Raja Ampat)|ID|-1.18|129.85|0.1
+Wangi-Wangi (Wakatobi)|ID|-5.33|123.55|0.15
+Kaledupa (Wakatobi)|ID|-5.5|123.75|0.1
+Tomia (Wakatobi)|ID|-5.65|123.95|0.1
+Binongko (Wakatobi)|ID|-5.97|124.05|0.12
+Karimunjawa|ID|-5.8|110.45|0.25
+Isole Thousand (Kepulauan Seribu)|ID|-5.75|106.55|0.3
+Nusa Penida|ID|-8.73|115.54|0.1
+Nusa Lembongan|ID|-8.68|115.45|0.04
+Gili Trawangan|ID|-8.35|116.04|0.025
+Gili Meno|ID|-8.35|116.06|0.015
+Gili Air|ID|-8.355|116.08|0.025
+Batam|ID|-1.05|104.0|0.15
+Bintan|ID|-1.1|104.5|0.2
+Karimun|ID|1.0|103.4|0.15
+Siberut (Mentawai)|ID|-1.4|98.95|0.3
+Sipora (Mentawai)|ID|-2.15|99.6|0.15
+Pagai (Mentawai)|ID|-2.9|100.1|0.3
+Nias|ID|1.1|97.55|0.4
+Simeulue|ID|2.6|96.0|0.35
+Isole Banyak|ID|2.25|97.3|0.2
+Enggano|ID|-5.4|102.25|0.2
+Natuna Besar|ID|3.9|108.2|0.4
+Isole Anambas|ID|3.1|106.2|0.4
+Isole Karimata|ID|-1.6|108.9|0.3
+Sangihe|ID|3.55|125.55|0.3
+Karakelang (Talaud)|ID|4.0|126.8|0.3
+Bunaken|ID|1.62|124.75|0.05
+Siau|ID|2.7|125.4|0.1
+Banda|ID|-4.55|129.9|0.15
+Isole Aru|ID|-6.0|134.5|0.5
+Isole Kei|ID|-5.7|132.75|0.3
+Isole Tanimbar|ID|-7.5|131.5|0.4
+Babar|ID|-7.9|129.7|0.2
+Wetar|ID|-7.8|126.2|0.3
+Alor|ID|-8.3|124.7|0.25
+Lembata|ID|-8.4|123.5|0.2
+Adonara|ID|-8.3|123.2|0.12
+Solor|ID|-8.5|123.0|0.12
+Komodo|ID|-8.55|119.5|0.12
+Rinca|ID|-8.7|119.7|0.1
+Moyo|ID|-8.25|117.55|0.12
+Selayar|ID|-6.2|120.5|0.25
+Muna|ID|-4.9|122.5|0.2
+Buton|ID|-5.0|122.9|0.2
+Kabaena|ID|-5.2|121.95|0.12
+Morotai|ID|2.35|128.4|0.2
+Obi|ID|-1.55|127.7|0.2
+Bacan|ID|-0.6|127.5|0.15
+Taliabu|ID|-1.8|124.8|0.3
+Mangole|ID|-1.9|125.9|0.15
+Ambon|ID|-3.65|128.15|0.1
+Haruku|ID|-3.6|128.4|0.06
+Saparua|ID|-3.55|128.65|0.06
+Biak|ID|-1.1|136.1|0.25
+Yapen|ID|-1.75|136.2|0.3
+Supiori|ID|-0.7|135.55|0.1
+Numfor|ID|-1.0|134.9|0.1
+Madura|ID|-7.0|113.5|0.4
+Bawean|ID|-5.75|112.65|0.1
+Kangean|ID|-7.0|115.3|0.3
+# --- Filippine ---
+Batan (Batanes)|PH|20.45|121.97|0.12
+Sabtang (Batanes)|PH|20.33|121.85|0.08
+Itbayat (Batanes)|PH|20.75|121.83|0.12
+Calayan (Babuyan)|PH|19.3|121.45|0.3
+Polillo|PH|14.85|122.0|0.2
+Catanduanes|PH|13.75|124.3|0.25
+Marinduque|PH|13.4|122.0|0.2
+Masbate|PH|12.3|123.55|0.3
+Tablas (Romblon)|PH|12.4|122.0|0.15
+Sibuyan|PH|12.4|122.55|0.12
+Romblon|PH|12.55|122.3|0.08
+Busuanga|PH|12.15|120.15|0.15
+Culion|PH|11.9|120.0|0.12
+Cuyo|PH|10.85|121.0|0.15
+Bantayan|PH|11.25|123.75|0.08
+Malapascua|PH|11.33|124.12|0.04
+Mactan|PH|10.3|123.97|0.05
+Camotes|PH|10.65|124.4|0.15
+Biliran|PH|11.55|124.45|0.1
+Dinagat|PH|10.2|125.6|0.2
+Siquijor|PH|9.2|123.55|0.12
+Camiguin|PH|9.17|124.72|0.1
+Basilan|PH|6.55|122.0|0.25
+Jolo (Sulu)|PH|6.0|121.0|0.2
+Isole Tawi-Tawi|PH|5.1|120.0|0.4
+Balabac|PH|7.95|117.0|0.15
+# --- Cuba ---
+Cayo Largo|CU|21.62|-81.55|0.12
+Isola della Gioventù|CU|21.7|-82.85|0.3
+Cayo Coco|CU|22.5|-78.5|0.15
+Jardines de la Reina|CU|20.8|-78.9|0.3
