@@ -383,11 +383,13 @@ function applyCountryPatterns(code) {
     path.setAttribute("fill", `url(#${patternId})`);
   });
 }
+const FLAG_GLOBE_ICON = "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect x='9' y='6' width='4' height='54' rx='2' fill='#cfd8e6'/><path d='M13 9C24 4 32 14 43 9S52 6 59 9V43C52 40 48 48 43 43S24 38 13 43Z' fill='#fff'/><circle cx='36' cy='26' r='11' fill='#2f8de4' stroke='#1b5fa8' stroke-width='1.4'/><ellipse cx='36' cy='26' rx='5.0' ry='11' fill='none' stroke='#ffffffcc' stroke-width='1.3'/><path d='M25 26H47M27.0 20.5Q36 23.8 45.0 20.5M27.0 31.5Q36 34.8 45.0 31.5' fill='none' stroke='#ffffffcc' stroke-width='1.3' stroke-linecap='round'/></svg>";
 function updateMapStyleControl() {
   const button = $("mapStyleToggle");
   if (!button) return;
   button.setAttribute("aria-pressed", String(flagMode));
-  $("mapStyleIcon").textContent = flagMode ? "🏳️" : "🎨";
+  if(flagMode) $("mapStyleIcon").innerHTML = FLAG_GLOBE_ICON;
+  else $("mapStyleIcon").textContent = "🎨";
   $("mapStyleLabel").textContent = flagMode ? "Bandiere" : "Colori";
   button.setAttribute("aria-label", flagMode ? "Passa alla modalità colori" : "Passa alla modalità bandiere");
 }
@@ -433,7 +435,12 @@ function render() {
     const section=document.createElement("section");
     section.className="visited-continent";
     const heading=document.createElement("h3");
-    heading.textContent=continent;
+    const continentTotal=COUNTRIES.filter(c=>c.continent===continent).length;
+    heading.append(continent+" ");
+    const continentCount=document.createElement("span");
+    continentCount.className="continent-count";
+    continentCount.textContent=`(${countries.length}/${continentTotal})`;
+    heading.append(continentCount);
     const list=document.createElement("div");
     list.className="visited-group";
     countries.forEach(c=>{
