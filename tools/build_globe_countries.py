@@ -47,22 +47,22 @@ for f in g110['features']:
     p=f['properties']; c=p['ISO_A2_EH']
     if c=='-99': continue
     lab[c]=(p['LABEL_X'],p['LABEL_Y'],p.get('NAME_IT'))
-def simp(ring):
+def simp(ring,tolcap=None):
     pts=ring[:-1] if ring[0]==ring[-1] else ring
     if len(pts)<=6: return ring
     xs=[p[0] for p in pts]; ys=[p[1] for p in pts]
     diag=math.hypot(max(xs)-min(xs),max(ys)-min(ys))
-    tol=min(TOL,diag*0.04)
+    tol=min(tolcap if tolcap is not None else TOL,diag*0.04)
     try:
         r=LinearRing(pts).simplify(tol,preserve_topology=True)
         c=list(r.coords)
         if len(c)>=4: return [list(p) for p in c]
     except Exception: pass
     return ring
-def q(ring):
+def q(ring,Qr=Q):
     out=[];last=None
     for x,y in ring:
-        k=(round(x*Q),round(y*Q))
+        k=(round(x*Qr),round(y*Qr))
         if k!=last: out.append(k); last=k
     if out[0]!=out[-1]: out.append(out[0])
     return out
@@ -89,18 +89,31 @@ for f in g10['features']:
     else: code=iso
     g=f['geometry']; polys=g['coordinates'] if g['type']=='MultiPolygon' else [g['coordinates']]
     out=[];best=None;shapes=[]
+    # superficie totale approssimata (km2): gli Stati minuscoli e i buchi dei loro enclave usano una griglia 10 volte piu fine
+    tot_km2=0
     for poly in polys:
-        rings=[]
-        for ring in poly:
+        try:
+            pg=Polygon(poly[0]); tot_km2+=pg.area*111*111*math.cos(math.radians(pg.centroid.y))
+        except Exception: pass
+    for poly in polys:
+        rings=[];kinds=[]
+        for ri,ring in enumerate(poly):
             nv0+=len(ring)
-            r=q(simp(ring))
+            xs=[pt[0] for pt in ring]; ys=[pt[1] for pt in ring]
+            diag=math.hypot(max(xs)-min(xs),max(ys)-min(ys))
+            fine=1
+            if diag<0.5 and (ri>0 or tot_km2<400): fine=10
+            r=q(simp(ring,0.0003 if fine>1 else None),Q*fine)
             if len(r)<4: continue
-            rings.append(r)
+            if ri>0:
+                a2=abs(sum(r[k][0]*r[k+1][1]-r[k+1][0]*r[k][1] for k in range(len(r)-1)))/2
+                if a2<30: continue
+            rings.append(r); kinds.append(fine)
         if not rings: continue
         nv+=sum(len(r) for r in rings)
-        sh=Polygon([(x/Q,y/Q) for x,y in rings[0]])
+        sh=Polygon([(x/(Q*kinds[0]),y/(Q*kinds[0])) for x,y in rings[0]])
         if best is None or sh.area>best[0]: best=(sh.area,sh.centroid)
-        out.append([enc(r) for r in rings]); shapes.append(fix(sh))
+        out.append([enc(r) if kd==1 else [kd,enc(r)] for r,kd in zip(rings,kinds)]); shapes.append(fix(sh))
     if not out: continue
     if code in lab: lx,ly,nit=lab[code]
     else: lx,ly,nit=round(best[1].x,3),round(best[1].y,3),None

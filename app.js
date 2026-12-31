@@ -41,7 +41,10 @@ function decodeGlobeCountries(data){
   if(!data||!Array.isArray(data.f)) return null;
   const scale=data.q||1000;
   const features=data.f.map(item=>{
-    const polygons=item.g.map(polygon=>polygon.map(encoded=>{
+    const polygons=item.g.map(polygon=>polygon.map(entry=>{
+      const fine=typeof entry==="string"?1:entry[0];
+      const encoded=typeof entry==="string"?entry:entry[1];
+      const unit=scale*fine;
       const ring=[];
       let x=0,y=0,pos=0,axis=0;
       while(pos<encoded.length){
@@ -53,7 +56,7 @@ function decodeGlobeCountries(data){
         }while(code&32);
         const delta=(value&1)?-((value+1)>>1):(value>>1);
         if(axis===0){x+=delta;axis=1;}
-        else{y+=delta;axis=0;ring.push([x/scale,y/scale]);}
+        else{y+=delta;axis=0;ring.push([x/unit,y/unit]);}
       }
       return ring;
     }));
@@ -621,9 +624,204 @@ function setupCustomGlobeTooltip(){
   });
   globeInstance.onPolygonClick((feature,event,coords)=>{
     if(!feature){hideMapTooltip();return;}
+    const microCode=globeMicroStateAt(coords);
+    if(microCode){showMapTooltip(event||globeLastMouseEvent,microCode);return;}
     const code=globeCountryCode(feature);
     if(!code) return;
     showMapTooltip(event||globeLastMouseEvent,code,globeIslandName(feature,coords));
+  });
+}
+/* ===== Marcatori per gli Stati piccoli + ricerca sul globo ===== */
+const GLOBE_MARKER_MAX_KM2=4000;
+let globeRingTimer=null,globeTooltipTimer=null,globeCountryInfoCache=new Map(),globeSearchIndex=null;
+function globeNormalize(text){return String(text||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9 ]+/g," ").replace(/\s+/g," ").trim();}
+function globeAngularDistance(lat1,lng1,lat2,lng2){
+  const rad=Math.PI/180,dLat=(lat2-lat1)*rad,dLng=(lng2-lng1)*rad;
+  const h=Math.sin(dLat/2)**2+Math.cos(lat1*rad)*Math.cos(lat2*rad)*Math.sin(dLng/2)**2;
+  return 2*Math.asin(Math.min(1,Math.sqrt(h)))/rad;
+}
+function globeCountryInfo(code){
+  if(globeCountryInfoCache.has(code)) return globeCountryInfoCache.get(code);
+  const feature=globePolygons.find(item=>globeCountryCode(item)===code);
+  if(!feature||!feature.geometry){globeCountryInfoCache.set(code,null);return null;}
+  const centre=globeFeatureCentroid(feature);
+  const polygons=[];
+  let total=0;
+  for(const polygon of feature.geometry.coordinates){
+    const ring=polygon[0];
+    let minLat=90,maxLat=-90,minLng=1e9,maxLng=-1e9,sum=0;
+    for(let i=0;i<ring.length;i++){
+      const [x,y]=ring[i],[nx,ny]=ring[(i+1)%ring.length];
+      if(x<minLng)minLng=x;if(x>maxLng)maxLng=x;if(y<minLat)minLat=y;if(y>maxLat)maxLat=y;
+      sum+=x*ny-nx*y;
+    }
+    const midLat=(minLat+maxLat)/2;
+    const area=Math.abs(sum/2)*111*111*Math.cos(midLat*Math.PI/180);
+    total+=area;
+    polygons.push({area,midLat,midLng:(minLng+maxLng)/2,height:maxLat-minLat,width:(maxLng-minLng)*Math.cos(midLat*Math.PI/180)});
+  }
+  let span=1;
+  for(const polygon of polygons){
+    if(total>=GLOBE_MARKER_MAX_KM2&&polygon.area<total*0.05) continue;
+    const reach=globeAngularDistance(centre.lat,centre.lng,polygon.midLat,polygon.midLng);
+    span=Math.max(span,2*reach+Math.max(polygon.height,polygon.width));
+  }
+  const info={lat:centre.lat,lng:centre.lng,area:total,span:Math.min(span,110)};
+  globeCountryInfoCache.set(code,info);
+  return info;
+}
+let globeMicroList=null;
+function globePointInRing(ring,lng,lat){
+  let inside=false;
+  for(let i=0,j=ring.length-1;i<ring.length;j=i++){
+    const xi=ring[i][0],yi=ring[i][1],xj=ring[j][0],yj=ring[j][1];
+    if((yi>lat)!==(yj>lat)&&lng<(xj-xi)*(lat-yi)/(yj-yi)+xi) inside=!inside;
+  }
+  return inside;
+}
+// Gli Stati minuscoli (Vaticano, San Marino, Monaco...) stanno dentro o accanto a un paese piu grande:
+// il click sul globo cade spesso sul vicino, quindi controlliamo noi in quale poligono piccolo cade il punto.
+function globeMicroStateAt(coords){
+  if(!coords||!Number.isFinite(coords.lat)||!Number.isFinite(coords.lng)) return "";
+  if(!globeMicroList){
+    globeMicroList=[];
+    const seen=new Set();
+    for(const feature of globePolygons){
+      const code=globeCountryCode(feature);
+      if(!code||seen.has(code)) continue;
+      seen.add(code);
+      const info=globeCountryInfo(code);
+      if(!info||info.area>=GLOBE_MARKER_MAX_KM2) continue;
+      const polygons=feature.geometry.coordinates.map(polygon=>{
+        const ring=polygon[0];
+        let minLng=1e9,maxLng=-1e9,minLat=90,maxLat=-90;
+        for(const [x,y] of ring){if(x<minLng)minLng=x;if(x>maxLng)maxLng=x;if(y<minLat)minLat=y;if(y>maxLat)maxLat=y;}
+        return {ring,minLng,maxLng,minLat,maxLat};
+      });
+      globeMicroList.push({code,polygons});
+    }
+  }
+  const offsets=[[0,0],[0.002,0],[-0.002,0],[0,0.002],[0,-0.002]];
+  // area di tocco minima di circa 4 pixel, per gli Stati cosi piccoli da non poterli centrare con il dito
+  const hostHeight=Math.max(200,($("map")||{}).clientHeight||400);
+  const tolerance=Math.max(0.002,4*Math.max(0.01,getGlobeAltitude())/(0.0187*hostHeight));
+  const cosLat=Math.max(0.2,Math.cos(coords.lat*Math.PI/180));
+  for(const item of globeMicroList){
+    for(const polygon of item.polygons){
+      const size=Math.max(polygon.maxLng-polygon.minLng,polygon.maxLat-polygon.minLat);
+      if(size<tolerance*2){
+        const dx=(coords.lng-(polygon.minLng+polygon.maxLng)/2)*cosLat,dy=coords.lat-(polygon.minLat+polygon.maxLat)/2;
+        if(Math.hypot(dx,dy)<=tolerance) return item.code;
+        continue;
+      }
+      if(coords.lng<polygon.minLng-0.003||coords.lng>polygon.maxLng+0.003||coords.lat<polygon.minLat-0.003||coords.lat>polygon.maxLat+0.003) continue;
+      for(const [dx,dy] of offsets){
+        if(globePointInRing(polygon.ring,coords.lng+dx,coords.lat+dy)) return item.code;
+      }
+    }
+  }
+  return "";
+}
+function globeSearchEntries(){
+  if(globeSearchIndex) return globeSearchIndex;
+  const english=new Map();
+  for(const feature of globePolygons){
+    const code=globeCountryCode(feature);
+    if(code&&!english.has(code)) english.set(code,(feature.properties&&feature.properties.NAME_EN)||"");
+  }
+  globeSearchIndex=COUNTRIES.map(country=>({code:country.code,name:countryName(country.code),keys:[globeNormalize(countryName(country.code)),globeNormalize(english.get(country.code)),globeNormalize(country.code)].filter(Boolean)}));
+  return globeSearchIndex;
+}
+function searchGlobeCountries(query){
+  const q=globeNormalize(query);
+  if(!q) return [];
+  const results=[];
+  for(const entry of globeSearchEntries()){
+    let score=-1;
+    entry.keys.forEach((key,index)=>{
+      if(index===2){if(key===q) score=Math.max(score,2);return;}
+      if(key.startsWith(q)) score=Math.max(score,4);
+      else if(key.includes(" "+q)) score=Math.max(score,3);
+      else if(q.length>=3&&key.includes(q)) score=Math.max(score,1);
+    });
+    if(score>=0) results.push({entry,score});
+  }
+  results.sort((x,y)=>y.score-x.score||x.entry.name.localeCompare(y.entry.name,"it"));
+  return results.slice(0,8).map(item=>item.entry);
+}
+function focusGlobeCountry(code){
+  if(!globeInstance) return;
+  const info=globeCountryInfo(code);
+  if(!info) return;
+  if(mapView!=="globe") setMapView("globe");
+  hideMapTooltip();
+  clearTimeout(globeRingTimer);clearTimeout(globeTooltipTimer);
+  const altitude=info.area<5?0.022:info.area<400?0.04:Math.min(1.7,Math.max(0.12,info.span/40+0.1));
+  globeInstance.controls().autoRotate=false;
+  globeInstance.pointOfView({lat:info.lat,lng:info.lng,altitude},1300);
+  const radius=Math.min(10,Math.max(1,info.span*0.4+0.5));
+  globeInstance
+    .ringsData([{lat:info.lat,lng:info.lng}])
+    .ringAltitude(0.026)
+    .ringColor(()=>t=>`rgba(255,214,102,${(1-t)*0.95})`)
+    .ringMaxRadius(radius)
+    .ringPropagationSpeed(radius/1.4)
+    .ringRepeatPeriod(900);
+  globeTooltipTimer=setTimeout(()=>{
+    const rect=$("map").getBoundingClientRect();
+    showMapTooltip({clientX:rect.left+rect.width/2,clientY:rect.top+rect.height/2},code);
+  },1400);
+  globeRingTimer=setTimeout(()=>{if(globeInstance) globeInstance.ringsData([]);},5200);
+}
+function setupGlobeSearch(){
+  const input=$("globeSearchInput"),list=$("globeSearchResults"),clear=$("globeSearchClear");
+  if(!input||!list||input.dataset.ready==="true") return;
+  input.dataset.ready="true";
+  let current=[];
+  const close=()=>{list.hidden=true;list.replaceChildren();current=[];};
+  const choose=entry=>{
+    close();
+    input.value=entry.name;
+    clear.hidden=false;
+    input.blur();
+    focusGlobeCountry(entry.code);
+  };
+  const render=()=>{
+    clear.hidden=!input.value;
+    current=searchGlobeCountries(input.value);
+    list.replaceChildren();
+    if(!input.value.trim()){list.hidden=true;return;}
+    if(!current.length){
+      const empty=document.createElement("li");
+      empty.className="empty";empty.textContent="Nessun risultato";
+      list.append(empty);list.hidden=false;return;
+    }
+    current.forEach(entry=>{
+      const item=document.createElement("li");
+      item.setAttribute("role","option");
+      const flag=document.createElement("img");
+      flag.alt="";flag.loading="lazy";
+      const url=tooltipFlagUrl(entry.code);
+      if(url) flag.src=url;else flag.style.visibility="hidden";
+      const name=document.createElement("span");
+      name.textContent=entry.name;
+      item.append(flag,name);
+      item.addEventListener("pointerdown",event=>{event.preventDefault();choose(entry);});
+      list.append(item);
+    });
+    list.hidden=false;
+  };
+  input.addEventListener("input",render);
+  input.addEventListener("focus",render);
+  input.addEventListener("keydown",event=>{
+    if(event.key==="Enter"&&current[0]){event.preventDefault();choose(current[0]);}
+    if(event.key==="Escape"){close();input.blur();}
+  });
+  input.addEventListener("blur",()=>setTimeout(close,120));
+  clear.addEventListener("click",()=>{
+    input.value="";close();clear.hidden=true;
+    if(globeInstance) globeInstance.ringsData([]);
+    hideMapTooltip();
   });
 }
 function countryColor(code){
@@ -988,6 +1186,7 @@ async function initGlobe(){
       return {baseTexture:!!globeBaseTextureConstructor,baseMaterial:!!globeBaseMaterial,flags:globeFlagMaterials.size,loading:[...globeLoadingFlags]};
     };
     globeInstance.controls().autoRotate=false;
+    globeInstance.controls().minDistance=101.9;
     globeInstance.controls().addEventListener("change",scheduleGlobeFlagVisibilityUpdate);
     globeInstance.controls().addEventListener("change",updateGlobeCulling);
     setupAdaptiveGlobeResolution();
@@ -1033,6 +1232,7 @@ async function initGlobe(){
       .polygonsData(globePolygons)
       .polygonStrokeColor(()=>"#b9c7d7");
     setupCustomGlobeTooltip();
+    setupGlobeSearch();
     updateGlobePolygons();
     updateGlobeFlags();
     retryGlobeMaterials();
@@ -1052,6 +1252,8 @@ function setMapView(view){
   $("globeViewBtn").classList.toggle("active",mapView==="globe");
   $("flatViewBtn").classList.toggle("active",mapView==="flat");
   $("mapStyleToggle").style.display="flex";
+  const globeSearchBox=$("globeSearch");
+  if(globeSearchBox) globeSearchBox.hidden=mapView!=="globe";
   if(mapView==="globe"&&globeInstance){
     globeInstance.controls().update();
     updateGlobePolygons();
