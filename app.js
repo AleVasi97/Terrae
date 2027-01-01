@@ -575,12 +575,16 @@ function tooltipFlagUrl(code){
   const urls=mapFlagUrls(code);
   return urls&&urls[0]||specialFlagUrl(code)||"";
 }
+function sameAsCountryName(islandName,code){
+  const clean=text=>String(text||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/^(isola|isole|arcipelago)\s+(di\s+|del\s+|della\s+|dei\s+|delle\s+)?/,"").replace(/[^a-z0-9]+/g," ").trim();
+  return clean(islandName)===clean(countryName(code));
+}
 function showMapTooltip(event,code,islandName){
   const tooltip=$("mapTooltip");
   if(!tooltip) return;
   tooltip.replaceChildren();
   const name=document.createElement("span");
-  name.textContent=islandName?`${islandName} (${countryName(code)})`:countryName(code);
+  name.textContent=islandName&&!sameAsCountryName(islandName,code)?`${islandName} (${countryName(code)})`:countryName(code);
   const flag=document.createElement("img");
   flag.alt="";
   const url=tooltipFlagUrl(code);
